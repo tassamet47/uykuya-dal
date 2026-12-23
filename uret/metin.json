@@ -1,0 +1,34 @@
+{
+"cumle":{
+"a1":"Buradan sonrası yalnızca ses.",
+"a2":"Telefonu ters çevir, kenara bırak. Gözlerini kapat.",
+"a3":"Başını yastığa bırak. Rahat ettiğin hâli bul.",
+"a4":"Uyumaya çalışmana gerek yok. Şu an yapman gereken hiçbir şey yok. Uzanıp dinlenmen yeter.",
+"b1":"Nefesini biraz yavaşlatalım. Ses yükselirken burnundan al. Alçalırken yavaşça ver.",
+"b2":"Derin olması gerekmiyor. Yumuşak olsun.",
+"b3":"Şimdi nefesini serbest bırak. Kendi hâline dönsün.",
+"c1":"Alnını gevşet. Gözlerinin çevresi yumuşasın.",
+"c2":"Çeneni bırak. Dilin ağzında rahatça dursun.",
+"c3":"Omuzların yatağa doğru ağırlaşsın.",
+"c4":"Kolların ağır. Ellerin ılık.",
+"c5":"Karnın yumuşak.",
+"c6":"Bacakların yatağa gömülsün.",
+"c7":"Ayakların ağır ve sıcak.",
+"d1":"Şimdi sana tek tek kelimeler söyleyeceğim. Her birini gözünde canlandır. Biraz bak, sonra bırak gitsin.",
+"d2":"Aralarında bağ kurmana gerek yok. Kaçırdıkların da önemli değil.",
+"g1":"Gece uyanmak çok normal. Saate bakmana gerek yok. Gözlerini kapat.",
+"g2":"Kelimeleri gözünde canlandır. Sonra bırak gitsin.",
+"o1":"Sana böyle, yavaşça kelimeler söyleyeceğim. Fener. Yelkenli."
+},
+"kelime":{
+"doga":"yaprak,kozalak,çakıl taşı,şelale,gökkuşağı,bulut,çiy damlası,kumsal,yosun,göl,tepe,vadi,çayır,kar tanesi,buz sarkıtı,ırmak,koy,mağara,gölge,palmiye,söğüt,çınar,mantar,saman balyası",
+"hayvan":"kaplumbağa,baykuş,kirpi,sincap,penguen,tavşan,yunus,uğur böceği,salyangoz,ördek,koala,zürafa,kuzu,serçe,deniz yıldızı,kelebek,fok,panda,leylek,balina,tırtıl,kedi yavrusu,at,geyik",
+"ev":"battaniye,yastık,çaydanlık,sandalye,perde,lamba,halı,ayna,çekmece,vazo,mum,sepet,masa örtüsü,sürahi,kavanoz,tahta kaşık,kapı kolu,yorgan,saksı,fincan,tabak,merdiven,raf,minder",
+"yiyecek":"elma,ekmek,karpuz,bal,zeytin,armut,kurabiye,havuç,üzüm salkımı,ceviz,mısır,çilek,limon,kestane,nar,peynir,bezelye,incir,balkabağı,erişte,susam,tarçın,şeftali,yulaf",
+"giysi":"kazak,atkı,eldiven,şapka,terlik,düğme,çorap,şemsiye,kemer,ayakkabı bağcığı,palto,hırka,cep,yün yumağı,fermuar,mendil,yağmurluk,önlük,bere,kurdele,çizme,pijama,gözlük,fular",
+"ulasim":"yelkenli,bisiklet,tren,balon,kayık,tramvay,traktör,vapur,kızak,teleferik,at arabası,karavan,kano,planör,köprü,iskele,tünel,istasyon,el arabası,kaykay,uçurtma,pusula,bavul,fener",
+"nesne":"kalem,defter,anahtar,zarf,pul,harita,kitap,makas,ip,kutu,cetvel,boya fırçası,büyüteç,takvim,kum saati,zil,mıknatıs,çivi,fırça,sünger,teleskop,kartpostal,mürekkep,kâğıt gemi",
+"muzik":"piyano,davul,flüt,keman,topaç,yapboz,misket,salıncak,oyuncak ayı,tahterevalli,akordeon,üçgen,kukla,domino taşı,müzik kutusu,arp,gitar,kaydırak,kardan adam,melodika,ney,zar,ksilofon,çıngırak",
+"yer":"deniz feneri,yel değirmeni,çardak,kütüphane,bahçe,fırın,kulübe,çeşme,avlu,balkon,sera,çiftlik,kule,park bankı,pazar yeri,tarla,liman,kaldırım,ahır,çadır,taş ev,kiler,patika,iglo",
+"bitki":"papatya,ayçiçeği,lavanta,lale,kaktüs,sarmaşık,buğday başağı,gelincik,nane,fesleğen,karahindiba,menekşe,palamut,nilüfer,yonca,çam dalı,bambu,pamuk,kekik,ıhlamur,defne,sümbül,zambak,filiz"
+}}
