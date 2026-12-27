@@ -1,4 +1,4 @@
-const CACHE='uykuya-dal-v2';
+const CACHE='uykuya-dal-v3';
 const FILES=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','ses/dizin.json?v=1','ses/ortak.bin?v=1','ses/kadin.bin?v=1'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('uykuya-dal-')&&x!==CACHE).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
